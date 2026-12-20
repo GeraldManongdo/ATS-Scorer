@@ -1,0 +1,293 @@
+/* ATS field and document comparison */
+.ats-view-page {
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+.ats-workspace {
+  display: grid;
+  grid-template-columns: minmax(400px, 43%) minmax(0, 57%);
+  width: 100%;
+  height: calc(100vh - 68px);
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ats-pane {
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 24px 28px;
+  overflow: hidden;
+}
+
+.ats-text-pane {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.resume-pane {
+  background: #e8ebe8;
+}
+
+.resume-preview {
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: 10px 2px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+
+.ats-view-page {
+  overflow: hidden;
+}
+.ats-workspace {
+  grid-template-columns: minmax(400px, 43%) minmax(0, 57%);
+}
+.ats-pane {
+  overflow: hidden;
+}
+.ats-text-pane {
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.resume-pane {
+  min-height: 0;
+}
+.resume-preview {
+  margin-top: 0;
+}
+.pane-heading h1,
+.pane-heading h2 {
+  font-size: 23px;
+}
+.pane-heading .eyebrow {
+  font-size: 12px;
+}
+.read-status {
+  font-size: 13px;
+}
+.pane-description {
+  font-size: 15px;
+  line-height: 1.55;
+}
+.ats-fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px 13px;
+  align-content: start;
+  padding-bottom: 12px;
+}
+.ats-field {
+  min-width: 0;
+  display: grid;
+  gap: 6px;
+  margin: 0;
+}
+.ats-field-wide {
+  grid-column: 1 / -1;
+}
+.ats-field-label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+.ats-field-control {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--soft);
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.5;
+}
+textarea.ats-field-control {
+  min-height: 92px;
+  resize: vertical;
+}
+.ats-field-wide textarea.ats-field-control {
+  min-height: 125px;
+}
+.ats-field-control[readonly] {
+  cursor: text;
+}
+.ats-section-title {
+  grid-column: 1 / -1;
+  margin: 12px 0 0;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 18px;
+}
+.ats-record {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 13px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: color-mix(in srgb, var(--paper) 82%, var(--soft));
+}
+.ats-record-heading {
+  grid-column: 1 / -1;
+  margin: 0;
+  color: var(--accent);
+  font-size: 15px;
+}
+.ats-record .ats-field-wide {
+  grid-column: 1 / -1;
+}
+.ats-record .ats-field-control {
+  background: var(--paper);
+}
+.ats-skill-section {
+  min-width: 0;
+  display: grid;
+  gap: 8px;
+}
+.ats-skill-section .ats-field-label {
+  margin: 0;
+}
+.ats-skill-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.ats-skill-badge {
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 6px 11px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--accent-soft);
+  color: var(--accent-dark);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.resume-preview {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  min-height: 0;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+}
+.pdf-page-frame {
+  flex: 0 0 auto;
+  width: fit-content;
+  max-width: 100%;
+  padding: 0;
+  background: #fff;
+  box-shadow: 0 2px 9px rgb(25 35 30 / 15%);
+}
+.pdf-page-canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+.resume-page-note {
+  flex: 0 0 auto;
+  margin: 10px 0 0;
+  padding: 9px 12px;
+  border: 1px solid #d3d9d4;
+  border-radius: 5px;
+  color: #48534d;
+  font-size: 13px;
+  text-align: center;
+}
+.docx-preview {
+  flex: 0 0 auto;
+  min-height: 0;
+}
+
+@media (max-width: 760px) {
+  .site-header {
+    height: 58px;
+  }
+
+  .ats-view-page {
+    overflow: auto;
+  }
+
+  .ats-workspace {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    height: auto;
+    min-height: calc(100vh - 58px);
+  }
+
+  .ats-pane {
+    min-height: 0;
+    padding: 20px 16px;
+    overflow: visible;
+  }
+
+  .ats-text-pane {
+    overflow-y: visible;
+  }
+
+  .resume-pane {
+    height: 76vh;
+    min-height: 460px;
+    overflow: hidden;
+  }
+
+  .ats-fields-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ats-record {
+    grid-template-columns: 1fr;
+  }
+
+  .ats-record-heading,
+  .ats-record .ats-field-wide {
+    grid-column: auto;
+  }
+
+  .ats-field-wide {
+    grid-column: auto;
+  }
+
+  .resume-preview {
+    flex: 1 1 auto;
+    min-height: 0;
+    align-items: center;
+    overflow-y: auto;
+  }
+
+  .resume-page-note {
+    margin: 0 0 12px;
+  }
+}
+
+@media (max-width: 420px) {
+  .ats-pane {
+    padding-right: 12px;
+    padding-left: 12px;
+  }
+
+  .resume-pane {
+    height: 72vh;
+    min-height: 380px;
+  }
+
+  .ats-record {
+    padding: 13px;
+  }
+}

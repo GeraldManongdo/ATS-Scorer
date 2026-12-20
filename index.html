@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Check how clearly applicant tracking systems can read your resume. Your file stays in your browser."
+    />
+    <title>Free ATS Resume Checker</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/landing.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="ATS Resume Checker home"
+        ><span class="wordmark-mark">A</span> Resume check</a
+      >
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#how-it-works">How it works</a>
+        <a href="#what-we-check">What we check</a>
+        <a class="nav-cta" href="#upload">Check my resume</a>
+      </nav>
+    </header>
+
+    <main class="landing-main">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Free resume readability check</p>
+          <h1 id="page-title">
+            Will your resume make it through the first read?
+          </h1>
+          <p class="intro-copy">
+            See what a typical applicant tracking system may pick up from your
+            resume, and get clear ways to improve it before you apply.
+          </p>
+          <ul class="hero-points">
+            <li>PDF and DOCX files</li>
+            <li>Practical feedback in seconds</li>
+            <li>Your resume stays on your device</li>
+          </ul>
+        </div>
+
+        <section class="scan-panel" id="upload" aria-labelledby="scan-title">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Start here</p>
+              <h2 id="scan-title">Upload your resume</h2>
+            </div>
+            <span class="file-types">PDF or DOCX</span>
+          </div>
+
+          <div class="upload-area">
+            <label class="upload-box" for="file">
+              <span class="upload-icon" aria-hidden="true">↑</span>
+              <span class="upload-title" id="file-label"
+                >Choose a resume file</span
+              >
+              <span class="upload-hint"
+                >Select a PDF or DOCX from your device</span
+              >
+              <span class="upload-action">Browse files</span>
+            </label>
+            <input
+              id="file"
+              class="file-input"
+              type="file"
+              accept=".pdf,.docx"
+            />
+            <p class="privacy-detail">
+              <span aria-hidden="true">◌</span> The file stays in your browser
+              so you can compare it with the extracted text.
+            </p>
+          </div>
+
+          <div class="scan-footer">
+            <span class="scan-status"
+              ><span class="scan-note">No account needed</span>
+              <span class="err" id="scan-error" role="alert"></span
+            ></span>
+            <button id="go" type="button">
+              Review my resume <span aria-hidden="true">→</span>
+            </button>
+          </div>
+        </section>
+      </section>
+
+      <section
+        class="content-section how-section"
+        id="how-it-works"
+        aria-labelledby="how-title"
+      >
+        <div class="content-heading">
+          <p class="eyebrow">A quick, simple process</p>
+          <h2 id="how-title">How the resume check works</h2>
+          <p>
+            Upload your file, choose whether to add a job description, then
+            review the findings.
+          </p>
+        </div>
+        <ol class="steps-list">
+          <li class="step-card">
+            <span class="step-number">01</span>
+            <h3>Choose your resume</h3>
+            <p>
+              Upload a PDF or DOCX. The checker reads the document on your
+              device.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">02</span>
+            <h3>Add a job description</h3>
+            <p>
+              This is optional. Add one if you want a keyword comparison for a
+              specific role.
+            </p>
+          </li>
+          <li class="step-card">
+            <span class="step-number">03</span>
+            <h3>Review your results</h3>
+            <p>
+              See an overall estimate, category scores, evidence, and
+              suggestions you can act on.
+            </p>
+          </li>
+        </ol>
+      </section>
+
+      <section
+        class="content-section checks-section"
+        id="what-we-check"
+        aria-labelledby="checks-title"
+      >
+        <div class="content-heading">
+          <p class="eyebrow">Inside the report</p>
+          <h2 id="checks-title">What the checker looks for</h2>
+          <p>
+            It checks common parsing and resume-writing issues. Each finding
+            includes an example or a suggested fix where possible.
+          </p>
+        </div>
+        <div class="check-grid">
+          <article class="check-item">
+            <span class="check-index">01</span>
+            <h3>Format and readability</h3>
+            <p>
+              Checks whether text can be extracted, and flags signs of tables,
+              columns, or a resume that may be too long.
+            </p>
+          </article>
+          <article class="check-item">
+            <span class="check-index">02</span>
+            <h3>Contact details</h3>
+            <p>
+              Looks for an email, phone number, and links in the readable text
+              of your document.
+            </p>
+          </article>
+          <article class="check-item">
+            <span class="check-index">03</span>
+            <h3>Sections and content</h3>
+            <p>
+              Checks for familiar section headings, specific skills, clear
+              action verbs, and measurable results.
+            </p>
+          </article>
+          <article class="check-item">
+            <span class="check-index">04</span>
+            <h3>Job match, if added</h3>
+            <p>
+              Compares relevant terms in your resume with the optional job
+              description and shows matched and missing terms.
+            </p>
+          </article>
+        </div>
+        <p class="note-box">
+          <strong>A score is a guide, not a hiring decision.</strong> Employers
+          use different systems and criteria. Use the findings to improve
+          clarity, not to add claims that aren’t true.
+        </p>
+      </section>
+
+      <section class="ats-explainer" aria-labelledby="ats-title">
+        <div>
+          <p class="eyebrow">A little context</p>
+          <h2 id="ats-title">What is an ATS?</h2>
+        </div>
+        <p>
+          An applicant tracking system is software employers use to collect and
+          organize applications. It may extract resume text so recruiters can
+          search and review candidate details. Clear headings, readable text,
+          and a sensible order make it easier for software and people to find
+          the information in your resume.
+        </p>
+      </section>
+
+      <section class="content-section faq-section" aria-labelledby="faq-title">
+        <div class="content-heading">
+          <p class="eyebrow">Good to know</p>
+          <h2 id="faq-title">Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Is my resume uploaded or stored?</summary>
+            <p>
+              No. The file is read in your browser and is not sent to a server.
+              A local browser copy is kept so the separate ATS view can show the
+              original beside its extracted text. The review is kept in this
+              tab’s session storage.
+            </p>
+          </details>
+          <details>
+            <summary>Do I need to add a job description?</summary>
+            <p>
+              No. You can skip it and still receive the standard resume review.
+              Add a job description if you want to see a keyword comparison for
+              a particular role.
+            </p>
+          </details>
+          <details>
+            <summary>Which file types can I check?</summary>
+            <p>
+              This checker accepts PDF and DOCX files. Scanned PDFs that contain
+              only images may not have readable text.
+            </p>
+          </details>
+          <details>
+            <summary>Does a high score guarantee an interview?</summary>
+            <p>
+              No. The score is based on common checks and cannot predict how a
+              particular employer reviews applications.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="closing-cta" aria-labelledby="closing-title">
+        <div>
+          <p class="eyebrow">Ready when you are</p>
+          <h2 id="closing-title">Take a closer look at your resume.</h2>
+          <p>
+            Your file stays in your browser. The review takes a few seconds.
+          </p>
+        </div>
+        <a class="closing-button" href="#upload"
+          >Check my resume <span aria-hidden="true">↑</span></a
+        >
+      </section>
+
+      <footer class="page-footer">
+        A practical review based on common resume checks. It is not affiliated
+        with an employer or a specific ATS provider.
+      </footer>
+    </main>
+
+    <dialog id="job-dialog" class="job-dialog" aria-labelledby="dialog-title">
+      <form method="dialog" id="job-form">
+        <button
+          class="dialog-close"
+          type="button"
+          id="close-dialog"
+          aria-label="Close"
+        >
+          ×
+        </button>
+        <p class="eyebrow">Optional / Job match</p>
+        <h2 id="dialog-title">Are you applying for a specific role?</h2>
+        <p class="dialog-copy">
+          Paste the job description to see which keywords match your resume. You
+          can skip this and continue with the standard review.
+        </p>
+        <label class="visually-hidden" for="jd">Job description</label>
+        <textarea
+          id="jd"
+          class="job-text"
+          placeholder="Paste the job description here"
+        ></textarea>
+        <div class="dialog-actions">
+          <button type="button" class="button-secondary" id="skip-job">
+            Skip this step
+          </button>
+          <button type="button" id="run-scan">
+            Continue to review <span aria-hidden="true">→</span>
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="assets/js/resume-config.js"></script>
+    <script src="assets/js/resume-reader.js"></script>
+    <script src="assets/js/resume-analysis.js"></script>
+    <script src="assets/js/report-renderer.js"></script>
+    <script src="assets/js/upload-flow.js"></script>
+  </body>
+</html>
+
+
+

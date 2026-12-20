@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Compare the text extracted from your resume with the original document."
+    />
+    <title>What the ATS Sees | ATS Resume Checker</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/ats-view.css" />
+  </head>
+  <body class="ats-view-page">
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="ATS Resume Checker home"
+        ><span class="wordmark-mark">A</span> Resume check</a
+      >
+      <a class="new-scan-link" href="results.html">← Back to report</a>
+    </header>
+
+    <main class="ats-workspace">
+      <section class="ats-pane ats-text-pane" aria-labelledby="ats-pane-title">
+        <div class="pane-heading">
+          <div>
+            <p class="eyebrow">Extracted content</p>
+            <h1 id="ats-pane-title">What the ATS sees</h1>
+          </div>
+          <span class="read-status"><span></span> Read order</span>
+        </div>
+        <p class="pane-description">
+          Fields below show the information we could read from your file.
+        </p>
+        <div id="ats-fields" class="ats-fields" aria-live="polite">
+          <p class="mut">Loading extracted fields…</p>
+        </div>
+      </section>
+
+      <section class="ats-pane resume-pane" aria-label="Resume preview">
+        <div id="resume-preview" class="resume-preview" aria-live="polite">
+          <p class="mut">Loading your resume preview…</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+    <script src="assets/js/ats-view.js"></script>
+  </body>
+</html>
+
+

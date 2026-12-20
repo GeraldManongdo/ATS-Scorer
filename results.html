@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta
+      name="description"
+      content="Your local ATS resume review and practical recommendations."
+    />
+    <title>Your Resume Review | ATS Resume Checker</title>
+    <link rel="stylesheet" href="assets/css/base.css" />
+    <link rel="stylesheet" href="assets/css/results.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="ATS Resume Checker home"
+        ><span class="wordmark-mark">A</span> Resume check</a
+      >
+      <a class="new-scan-link" href="index.html">← Scan another resume</a>
+    </header>
+
+    <main class="report-main">
+      <section class="intro report-intro" aria-labelledby="results-title">
+        <p class="eyebrow">Your report</p>
+        <h1 id="results-title">Resume review</h1>
+        <p class="intro-copy">
+          A practical check of how your resume may be read and understood. Start
+          with the highest priority fixes.
+        </p>
+      </section>
+
+      <div id="out" aria-live="polite" aria-busy="true">
+        <div class="result-card"><p class="mut">Loading your review…</p></div>
+      </div>
+
+      <section class="ats-compare-card" aria-labelledby="ats-compare-title">
+        <div class="ats-compare-icon" aria-hidden="true">Aa</div>
+        <div class="ats-compare-copy">
+          <p class="section-kicker">04 / Side-by-side view</p>
+          <h2 id="ats-compare-title">What the ATS sees</h2>
+          <p>
+            Compare the text extracted from your resume with the original
+            document. Check that headings, dates, and details appear in a
+            sensible reading order.
+          </p>
+        </div>
+        <a class="ats-compare-button" href="ats-view.html"
+          >Open ATS view <span aria-hidden="true">→</span></a
+        >
+      </section>
+
+      <footer class="page-footer">
+        This score is an estimate. Different employers use different screening
+        systems.
+      </footer>
+    </main>
+
+    <script src="assets/js/resume-config.js"></script>
+    <script src="assets/js/resume-reader.js"></script>
+    <script src="assets/js/resume-analysis.js"></script>
+    <script src="assets/js/report-renderer.js"></script>
+    <script src="assets/js/upload-flow.js"></script>
+  </body>
+</html>
+
+
+
